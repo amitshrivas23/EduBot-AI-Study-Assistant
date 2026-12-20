@@ -1,0 +1,24 @@
+# EduBot Core Cheat Sheet
+
+## Python Basics
+- Mutable types: list, dict, set. Immutable types: int, float, str, tuple.
+- Tuple: ordered, immutable sequence, e.g., coords = (10, 20). Functions returning multiple values return a tuple by default.
+- range(start, stop, step): generates numbers from start up to (stop - 1).
+
+## Machine Learning
+- Supervised Learning: learns from labeled data (Classification, Regression).
+- Unsupervised Learning: finds patterns in unlabeled data (Clustering, PCA).
+- Reinforcement Learning: agent learns via rewards and penalties in an environment.
+- Overfitting: high train accuracy, low test accuracy (memorizing noise). Underfitting: low train and test accuracy.
+- Precision = TP / (TP + FP). Recall = TP / (TP + FN).
+
+## Deep Learning
+- ANN / MLP: input layer, hidden layers with activation functions (ReLU, sigmoid), and output layer trained via backpropagation and gradient descent.
+
+## Natural Language Processing (NLP)
+- Tokenization: splitting text into words or subwords.
+- Stemming: chopping word endings crudely (e.g., "running" -> "run"). Lemmatization: reducing to a valid dictionary root.
+- Bag of Words (BoW): counts word occurrences ignoring order.
+- TF-IDF: rewards words frequent in one document but rare across the whole corpus.
+- Word Embeddings (Word2Vec/GloVe): dense vectors capturing semantic meaning.
+- BERT: bidirectional transformer encoder (great for understanding/classification). GPT: autoregressive transformer decoder (great for text generation).
